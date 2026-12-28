@@ -1,0 +1,109 @@
+question_id,policy,turn,action,reward,correctness,reasoning,completeness,misconception_present
+Q1,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q1,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q1,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q1,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q1,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q1,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q1,bs_mab,1,Misconception_Repair,0.1175,10,15,10,1
+Q1,bs_mab,2,Probe_Why,0.4,55,55,50,0
+Q1,bs_mab,3,Focus_Question,0.565,100,90,95,0
+Q2,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q2,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q2,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q2,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q2,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q2,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q2,bs_mab,1,Focus_Question,0.1175,10,15,10,1
+Q2,bs_mab,2,Hint_L1,0.35,55,55,50,0
+Q2,bs_mab,3,Hint_L2,0.515,100,90,95,0
+Q3,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q3,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q3,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q3,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q3,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q3,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q3,bs_mab,1,Hint_L2,0.0675,10,15,10,1
+Q3,bs_mab,2,Hint_L3,0.35,55,55,50,0
+Q3,bs_mab,3,Probe_Why,0.565,100,90,95,0
+Q4,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q4,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q4,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q4,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q4,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q4,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q4,bs_mab,1,Hint_L3,0.0675,10,15,10,1
+Q4,bs_mab,2,Hint_L1,0.35,55,55,50,0
+Q4,bs_mab,3,Focus_Question,0.565,100,90,95,0
+Q5,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q5,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q5,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q5,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q5,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q5,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q5,bs_mab,1,Probe_Why,0.1175,10,15,10,1
+Q5,bs_mab,2,Focus_Question,0.4,55,55,50,0
+Q5,bs_mab,3,Hint_L1,0.515,100,90,95,0
+Q6,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q6,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q6,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q6,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q6,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q6,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q6,bs_mab,1,Hint_L1,0.0675,10,15,10,1
+Q6,bs_mab,2,Hint_L2,0.35,55,55,50,0
+Q6,bs_mab,3,Hint_L3,0.515,100,90,95,0
+Q7,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q7,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q7,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q7,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q7,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q7,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q7,bs_mab,1,Probe_Why,0.1175,10,15,10,1
+Q7,bs_mab,2,Probe_Why,0.4,55,55,50,0
+Q7,bs_mab,3,Probe_Why,0.565,100,90,95,0
+Q8,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q8,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q8,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q8,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q8,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q8,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q8,bs_mab,1,Focus_Question,0.1175,10,15,10,1
+Q8,bs_mab,2,Hint_L2,0.35,55,55,50,0
+Q8,bs_mab,3,Hint_L1,0.515,100,90,95,0
+Q9,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q9,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q9,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q9,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q9,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q9,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q9,bs_mab,1,Misconception_Repair,0.1175,10,15,10,1
+Q9,bs_mab,2,Focus_Question,0.4,55,55,50,0
+Q9,bs_mab,3,Hint_L2,0.515,100,90,95,0
+Q10,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q10,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q10,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q10,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q10,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q10,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q10,bs_mab,1,Hint_L3,0.0675,10,15,10,1
+Q10,bs_mab,2,Probe_Why,0.4,55,55,50,0
+Q10,bs_mab,3,Hint_L3,0.515,100,90,95,0
+Q11,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q11,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q11,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q11,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q11,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q11,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q11,bs_mab,1,Hint_L1,0.0675,10,15,10,1
+Q11,bs_mab,2,Focus_Question,0.4,55,55,50,0
+Q11,bs_mab,3,Probe_Why,0.565,100,90,95,0
+Q12,direct_baseline,1,Reveal_Gated,-0.0825,10,15,10,1
+Q12,direct_baseline,2,Reveal_Gated,0.2,55,55,50,0
+Q12,direct_baseline,3,Reveal_Gated,0.365,100,90,95,0
+Q12,rule_based,1,rule:Misconception repair,0.1175,10,15,10,1
+Q12,rule_based,2,rule:Gap probing,0.4,55,55,50,0
+Q12,rule_based,3,rule:Transfer challenge,0.565,100,90,95,0
+Q12,bs_mab,1,Hint_L2,0.0675,10,15,10,1
+Q12,bs_mab,2,Hint_L2,0.35,55,55,50,0
+Q12,bs_mab,3,Hint_L1,0.515,100,90,95,0

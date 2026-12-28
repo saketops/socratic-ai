@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q1",
+    "subject": "Math",
+    "question": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
+    "wrong_answer": "The ball costs 10 cents.",
+    "misconception": "Additive split error (10c/1.00) ignoring the $1.00 difference constraint.",
+    "partial_answer": "If ball is 10 cents bat would be 1.10, total 1.20 so that's wrong. Maybe 5 cents?",
+    "correct_answer": "Let ball = x, bat = x + 1.00. So x + x + 1.00 = 1.10, 2x = 0.10, x = 0.05. The ball costs 5 cents and bat costs $1.05.",
+    "concept": "linear equation"
+  },
+  {
+    "id": "Q2",
+    "subject": "Math",
+    "question": "What is 15% of 80?",
+    "wrong_answer": "15% of 80 is 15.",
+    "misconception": "Treats percent as a whole number to subtract/add rather than a proportion.",
+    "partial_answer": "15% means 15 out of 100, so 15/100 * 80.",
+    "correct_answer": "15% means 15/100 = 0.15. So 0.15 * 80 = 12. Therefore 15% of 80 is 12.",
+    "concept": "percent"
+  },
+  {
+    "id": "Q3",
+    "subject": "Math",
+    "question": "If you flip a fair coin twice, what is the probability of getting two heads?",
+    "wrong_answer": "It's 1/2 because heads is one of two outcomes.",
+    "misconception": "Ignores sample space for two independent events; confuses single-flip probability.",
+    "partial_answer": "There are 4 outcomes: HH, HT, TH, TT. So two heads is one of these.",
+    "correct_answer": "Sample space is {HH, HT, TH, TT}, 4 equally likely outcomes. Only HH is two heads, so probability = 1/4 = 0.25.",
+    "concept": "probability"
+  },
+  {
+    "id": "Q4",
+    "subject": "Math",
+    "question": "Simplify: 2 + 3 * 4",
+    "wrong_answer": "20",
+    "misconception": "Left-to-right evaluation ignoring order of operations.",
+    "partial_answer": "I should do multiplication before addition. So 3*4 = 12.",
+    "correct_answer": "By order of operations, multiply first: 3*4 = 12, then add: 2 + 12 = 14.",
+    "concept": "order of operations"
+  },
+  {
+    "id": "Q5",
+    "subject": "Math",
+    "question": "A shirt costs $50 and is discounted by 20%. What is the sale price?",
+    "wrong_answer": "It costs $30.",
+    "misconception": "Subtracts percent number directly from price.",
+    "partial_answer": "20% of 50 is 10, so discount is $10.",
+    "correct_answer": "20% of $50 = 0.20 * 50 = $10 discount. Sale price = 50 - 10 = $40.",
+    "concept": "percent discount"
+  },
+  {
+    "id": "Q6",
+    "subject": "Math",
+    "question": "Which is larger: 1/3 or 1/4?",
+    "wrong_answer": "1/4 is larger because 4 is bigger than 3.",
+    "misconception": "Larger denominator means larger fraction.",
+    "partial_answer": "If you cut a pizza into 3 pieces each piece is bigger than cutting into 4 pieces.",
+    "correct_answer": "1/3 is larger because the whole is divided into fewer parts. 1/3 ≈ 0.333 > 0.25 = 1/4.",
+    "concept": "fractions"
+  },
+  {
+    "id": "Q7",
+    "subject": "Math",
+    "question": "Solve for x: 2x + 5 = 17",
+    "wrong_answer": "x = 11",
+    "misconception": "Subtracts/adds incorrectly or ignores coefficient (17-5=12 then stops, or 17+5).",
+    "partial_answer": "Subtract 5 from both sides: 2x = 12.",
+    "correct_answer": "2x + 5 = 17 => 2x = 17 - 5 = 12 => x = 12/2 = 6.",
+    "concept": "linear equation"
+  },
+  {
+    "id": "Q8",
+    "subject": "Math",
+    "question": "What is the area of a rectangle with length 6 and width 4?",
+    "wrong_answer": "20",
+    "misconception": "Confuses area with perimeter.",
+    "partial_answer": "Area is length times width, not adding all sides.",
+    "correct_answer": "Area of rectangle = length * width = 6 * 4 = 24 square units. (Perimeter would be 2*(6+4)=20.)",
+    "concept": "area vs perimeter"
+  },
+  {
+    "id": "Q9",
+    "subject": "Math",
+    "question": "If y = 3x and x = 4, what is y?",
+    "wrong_answer": "y = 34",
+    "misconception": "Treats 3x as concatenation (34) instead of multiplication.",
+    "partial_answer": "3x means 3 times x.",
+    "correct_answer": "3x means 3 * x. So y = 3 * 4 = 12.",
+    "concept": "algebraic notation"
+  },
+  {
+    "id": "Q10",
+    "subject": "Math",
+    "question": "A bag has 3 red and 2 blue marbles. What is the probability of picking a red marble?",
+    "wrong_answer": "3/2",
+    "misconception": "Uses ratio of red to blue instead of red to total.",
+    "partial_answer": "There are 3 red out of 5 total marbles.",
+    "correct_answer": "Total marbles = 3 + 2 = 5. Favorable = red = 3. Probability = 3/5 = 0.6.",
+    "concept": "probability"
+  },
+  {
+    "id": "Q11",
+    "subject": "Math",
+    "question": "What is the value of 5^2?",
+    "wrong_answer": "10",
+    "misconception": "Confuses exponentiation with multiplication by 2.",
+    "partial_answer": "5^2 means 5 multiplied by itself.",
+    "correct_answer": "5^2 = 5 * 5 = 25 (not 5*2).",
+    "concept": "exponents"
+  },
+  {
+    "id": "Q12",
+    "subject": "Math",
+    "question": "If a car travels 150 km in 3 hours, what is its average speed?",
+    "wrong_answer": "450 km/h",
+    "misconception": "Multiplies instead of dividing distance by time.",
+    "partial_answer": "Speed is distance divided by time, so 150/3.",
+    "correct_answer": "Average speed = distance / time = 150 km / 3 h = 50 km/h.",
+    "concept": "rate"
+  }
+]
